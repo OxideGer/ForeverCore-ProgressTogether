@@ -26,13 +26,16 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 
 ## What it needs
 
-- No core changes, no database changes and no add-on. Also proposed for ForeverCore in [pull request 642](https://github.com/Karrz1/ForeverCore/pull/642)
+- Nothing else. No core hooks, no database changes and no add-on
 
 ## Install
 
-The branch [dev-ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-ForeverCore) already contains this module and everything it needs. With it, start at step 2.
+1. In your ForeverCore source folder, get the module:
 
-1. Copy `src` into your ForeverCore source folder
+   ```
+   git clone https://github.com/OxideGer/ForeverCore-ProgressTogether.git src/modules/ProgressTogether
+   ```
+
 2. Configure with the module and build the worldserver:
 
    ```
@@ -56,7 +59,7 @@ Played on a beta server with the game client. There are no unit tests for this m
 
 ## More details
 
-- [ProgressTogether](src/modules/ProgressTogether/conf/progress_together.conf.dist)
+- [ProgressTogether](conf/progress_together.conf.dist)
 
 The notes in the module folders come from the ForeverCore source. Where they differ about testing, this page is newer.
 
