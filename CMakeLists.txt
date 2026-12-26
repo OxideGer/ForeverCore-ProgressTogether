@@ -29,3 +29,11 @@ set_target_properties(progress-together PROPERTIES FOLDER "server")
 trinity_add_module(progress-together AddSC_progress_together
   CONFIGS
     ${CMAKE_CURRENT_SOURCE_DIR}/conf/progress_together.conf.dist)
+
+# Unit tests of the rules: target progress-together-tests
+if(BUILD_TESTING)
+  add_executable(progress-together-tests tests/ProgressTogetherPlan.cpp)
+  target_include_directories(progress-together-tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_SOURCE_DIR}/tests)
+  target_link_libraries(progress-together-tests PRIVATE trinity-core-interface game-interface Catch2::Catch2WithMain)
+  set_target_properties(progress-together-tests PROPERTIES FOLDER "tests")
+endif()

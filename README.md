@@ -19,6 +19,7 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 | | | |
 |---|---|---|
 | 📜 | **Shared quests** | A quest the leader accepts goes to every member who may take it |
+| ⏩ | **Catching up** | With `CompletePreviousQuests = 1`, members that miss earlier quests of a line get them marked as done, without rewards, and go on with the leader. Class, race, level, profession and reputation still count |
 | 🎯 | **Shared progress** | Kills, quest items, used objects and talks of one member count for all, at any distance |
 | ✅ | **Shared completion** | When the leader's quest is complete, everyone can turn it in and gets their own reward |
 | 🤝 | **Level cap** | Nobody out-levels the leader. When the leader levels up, the members follow |
@@ -52,8 +53,9 @@ Every feature has its own switch in the same file.
 
 ## State
 
-Played on a beta server with the game client. There are no unit tests for this module.
+Played on a beta server with the game client, except catching up, which is not confirmed in game yet. Unit tests cover which earlier quests are missing.
 
+- With `CompletePreviousQuests = 1` members skip whole quest lines, attunements included, and lose the rewards of the skipped quests
 - With `LevelCap = 1` a low member jumps to the leader's level when the leader levels up. On a public realm that allows boosting
 - `ShareTradableItems = 1` lets players copy tradable quest items. Use it only where everybody trusts each other
 
