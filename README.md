@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="images/forevercore-banner.png" alt="ForeverCore - Progress Together" width="860">
+
 # Progress Together
 
 **Quest and level as one group, led by the group leader.**
